@@ -5,6 +5,8 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import Header from './components/Header'
 import Homepage from './pages/Homepage'
+import 'swiper/css';
+import 'swiper/css/navigation'; // if using navigation arrows
 
 function App() {
   const [count, setCount] = useState(0)
@@ -13,6 +15,7 @@ function App() {
     <div className='app-background'>
       
       <Homepage/>
+       
       
       
      

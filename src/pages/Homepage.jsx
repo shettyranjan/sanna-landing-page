@@ -5,6 +5,7 @@ import { Container, Row, Col } from 'react-bootstrap';
 import Header from '../components/Header'; // Adjust path as needed
 import FeaturesSection from '../components/FeaturesSection';
 import SliderSection from '../components/SliderSection';
+import Services from '../components/Services';
 
 function Homepage() {
   useEffect(() => {
@@ -62,6 +63,7 @@ function Homepage() {
       
       <FeaturesSection />
       <SliderSection />
+      <Services />
 
       
     </>
